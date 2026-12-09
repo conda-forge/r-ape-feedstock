@@ -3,7 +3,7 @@
 
 package:
   name: r-ape
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d6cde3dda751597ad741f634f143a3eb521b957fd1a23ceefba78a2716422d8e
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
